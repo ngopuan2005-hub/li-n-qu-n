@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><defs><linearGradient id="alloy" x1="0" y1="0" x2="144" y2="100" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0b9"/><stop offset=".28" stop-color="#d8ac77"/><stop offset=".60" stop-color="#a697d7"/><stop offset=".82" stop-color="#efe2ff"/><stop offset="1" stop-color="#ddb57d"/></linearGradient></defs>
+ <g stroke-linejoin="round" fill="none">
+ <path d="M2 19 19 2H142V125L125 142H2Z" stroke="#141227" stroke-width="5.7"/>
+ <path d="M2 19 19 2H142V125L125 142H2Z" stroke="url(#alloy)" stroke-width="2.475"/>
+ <path d="M7 24V10h22 M115 10h22v14 M7 120v14h22 M115 134h22v-14 M2 35v74 M142 35v74" stroke="#c5b2ef" stroke-width="1.5" opacity=".84"/>
+ <path d="M4 49v14 M140 81v14 M16 3h14 M114 141h14" stroke="url(#alloy)" stroke-width="3.3"/>
+ </g><path d="M2 25l2 3-2 3-2-3Z M142 113l2 3-2 3-2-3Z" fill="#f1d596"/></svg>
